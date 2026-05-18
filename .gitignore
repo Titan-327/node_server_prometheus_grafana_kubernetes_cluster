@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# build/output
+dist/
+build/
+
+# coverage
+coverage/
+
+# Docker
+*.tar
+
+# Kubernetes temp files
+*.tmp
+*.swp
+
+# npm cache
+.npm
+
+# optional lockfiles
+# package-lock.json
+# yarn.l
