@@ -16,6 +16,11 @@ spec:
         app: grafana
 
     spec:
+      securityContext:
+        runAsUser: 472
+        runAsGroup: 472
+        fsGroup: 472
+
       containers:
         - name: grafana
 
@@ -23,6 +28,16 @@ spec:
 
           ports:
             - containerPort: 3000
+
+          volumeMounts:
+            - name: grafana-storage
+              mountPath: /var/lib/grafana
+
+      volumes:
+        - name: grafana-storage
+
+          persistentVolumeClaim:
+            claimName: grafana-pvc
 
 ---
 apiVersion: v1
